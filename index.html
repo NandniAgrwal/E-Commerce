@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ecommerce</title>
+    <style>
+        body {
+            background-color: #fffaf0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 50px;
+        }
+
+        table {
+            border-collapse: separate;
+            background-color: bisque;
+            font-size: 20px;
+            border-spacing: 20px;
+            margin: 30px auto; 
+            display: table;   
+        }
+
+        th, td {
+            padding: 20px 20px;
+            text-align: center;
+            vertical-align: middle;
+        }
+
+        th {
+            font-weight: bold;
+            font-size: 22px;
+        }
+        .line-row td {
+            padding: 0;
+            height: 10px;
+        }
+
+        .line-row td hr {
+            border: none;
+            border-top: 2px solid black;
+            margin: 0;
+        }
+        h2{
+            text-align: center;
+            font-family: 'Times New Roman', Times, serif;
+            font-size: 30px;
+        }
+        p{
+            text-align: center;
+            font-size: 20px;
+            font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        }
+        .Confirm-button{
+            margin: 0 0 0 520px;
+            font-size: 30px;
+            background-color:green;
+        }
+        .Cancel-button{
+            margin: 0 0 0 80px;
+            font-size: 30px;
+            background-color:red;
+        }
+    </style>
+</head>
+<body>
+    <h1>Order Summary</h1>
+    <table>
+        <tr>
+            <th>Product</th>
+            <th>Quantity</th>
+            <th>Price</th>
+        </tr>
+
+        <tr>
+            <td>EarBuds</td>
+            <td>1</td>
+            <td>$20.00</td>
+        </tr>
+
+        <tr>
+            <td>Speaker</td>
+            <td>3</td>
+            <td>$48.10</td>
+        </tr>
+
+        <tr>
+            <td>USB_Cable</td>
+            <td>4</td>
+            <td>$45.08</td>
+        </tr>
+
+        <tr class="line-row">
+            <td colspan="3"><hr></td>
+        </tr>
+
+        <tr>
+            <td><strong>Total</strong></td>
+            <td></td>
+            <td><strong>$113.18</strong></td>
+        </tr>
+    </table>
+
+    <h2>Shipping Details</h2>
+
+    <p>Name: John Doe <br>
+       Address: 123 Main St, Cityville <br>
+       Payment: Cash on Delivery
+    </p>
+    <button class="Confirm-button">Confirm</button>
+    <button class="Cancel-button">Cancel</button>
+</body>
+</html>
